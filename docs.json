@@ -1,0 +1,53 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "name": "Snippet Bubble Manager",
+  "theme": "palm",
+  "colors": {
+    "primary": "#94cb04",
+    "light": "#545454",
+    "dark": "#94cb04"
+  },
+  "favicon": "https://media.brand.dev/288cc7c4-5cef-4376-950b-bdf0083eedae.png",
+  "navbar": {
+    "primary": {
+      "type": "github",
+      "href": "https://github.com/CassieMarie0728/snippet-bubble-manager"
+    }
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/CassieMarie0728/snippet-bubble-manager"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": ["introduction", "quickstart", "firebase-setup"]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/snippets",
+              "features/folders",
+              "features/floating-bubble",
+              "features/ai-generation",
+              "features/import-export"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": ["configuration/environment", "configuration/firestore-rules"]
+          },
+          {
+            "group": "Reference",
+            "pages": ["reference/data-model", "reference/languages", "reference/templates"]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+---
+title: "Snippet Bubble Manager"
+description: "Your code snippets, floating wherever you need them. One click away, always within reach."
+---
+
+<CardGroup cols={2}>
+  <Card title="Quick Start" icon="rocket" href="/quickstart">
+    Get up and running in under 5 minutes — clone, configure Firebase, and launch.
+  </Card>
+  <Card title="Firebase Setup" icon="fire" href="/firebase-setup">
+    Set up your Firebase project with Firestore and Authentication.
+  </Card>
+  <Card title="Floating Bubble" icon="circle" href="/features/floating-bubble">
+    Learn how the always-on-top draggable bubble UI works.
+  </Card>
+  <Card title="AI Generation" icon="wand-magic-sparkles" href="/features/ai-generation">
+    Generate and autocomplete code snippets with Google Gemini.
+  </Card>
+</CardGroup>
+
+## What is Snippet Bubble Manager?
+
+Snippet Bubble Manager is a **floating, always-on-top snippet tool** that lives inside your browser workflow. It gives you instant one-click access to your personal code library without switching windows or digging through files.
+
+Sign in with Google, save your snippets to Firestore, and the draggable bubble sits quietly in the corner of any page — ready to copy code to your clipboard the moment you need it.
+
+## Key features
+
+<CardGroup cols={2}>
+  <Card title="Floating bubble UI" icon="circle-dot">
+    A draggable, always-visible bubble that expands into a quick-access snippet panel. Works on top of any web content.
+  </Card>
+  <Card title="One-click copy" icon="copy">
+    Copy any snippet to your clipboard instantly. Tracks the last-copied timestamp in Firestore for reference.
+  </Card>
+  <Card title="AI snippet generation" icon="sparkles">
+    Describe what you need in plain English and Gemini generates the code, title, and language tag automatically.
+  </Card>
+  <Card title="Smart organization" icon="folder">
+    Organize snippets into folders. Mark favorites and pin the most-used snippets to the top of your list.
+  </Card>
+  <Card title="Full-text search" icon="magnifying-glass">
+    Search across snippet titles, code content, tags, and language simultaneously from both the main view and the bubble panel.
+  </Card>
+  <Card title="Import & export" icon="arrow-right-arrow-left">
+    Bulk-import snippets from a JSON file or export your entire library for backup and portability.
+  </Card>
+  <Card title="Monaco editor" icon="code">
+    Write and edit code in a full Monaco (VS Code) editor with syntax highlighting and AI inline completions.
+  </Card>
+  <Card title="Firebase sync" icon="cloud">
+    Real-time Firestore sync with ownership-based security rules — your snippets are private to your account.
+  </Card>
+</CardGroup>
+
+## How it works
+
+<Steps>
+  <Step title="Sign in with Google">
+    Firebase Authentication handles sign-in. Your Google account becomes the owner of all your snippets — no other user can read or modify them.
+  </Step>
+  <Step title="Create snippets">
+    Add snippets manually in the Monaco editor, generate them with AI, or apply one of the built-in templates. Each snippet has a title, code, language, optional description, tags, and folder assignment.
+  </Step>
+  <Step title="Use the bubble">
+    The floating bubble sits in the corner of your screen. Click it to expand the quick panel, search your snippets, and copy code to your clipboard in one click.
+  </Step>
+  <Step title="Stay organized">
+    Group related snippets into folders. Pin the most-used ones to the top. Star your favorites for quick filtering.
+  </Step>
+</Steps>
+
+## Tech stack
+
+| Layer | Technology |
+|---|---|
+| Frontend | React 19 + TypeScript + Vite |
+| Styling | Tailwind CSS v4 |
+| Code editor | Monaco Editor |
+| Animations | Motion (Framer Motion) |
+| AI | Google Gemini via `@google/genai` |
+| Backend | Firebase Firestore |
+| Auth | Firebase Authentication (Google) |
